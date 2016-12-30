@@ -1,1 +1,0 @@
-[wiki](https://github.com/srxboys/RXExtenstion/wiki)
