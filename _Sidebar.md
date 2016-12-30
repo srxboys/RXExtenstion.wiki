@@ -1,1 +1,1 @@
-![12122](https://github.com/srxboys/RXExtenstion/wiki)
+[12122](https://github.com/srxboys/RXExtenstion/wiki)
