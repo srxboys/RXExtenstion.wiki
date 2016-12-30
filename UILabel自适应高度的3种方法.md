@@ -1,9 +1,9 @@
 
-- 第一种 -- 可以得到宽高 -- 前提一个无线大
-```objc
-    //不能对富文本赋值后的计算
-    _textHeight = [label textRectForBounds:frame limitedToNumberOfLines:1].size.height;
-````
+- 第一种 -- 可以得到宽高 -- 前提一个无线大 <br>
+
+>  - 不能对富文本赋值后的计算<br>
+>  - _textHeight = [label textRectForBounds:frame limitedToNumberOfLines:1].size.height;
+
 
 ----
 
