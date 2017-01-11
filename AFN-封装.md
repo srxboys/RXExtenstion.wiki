@@ -1,5 +1,5 @@
 # AFN 封装
-
+- [https 配置和修改]()
 - post请求
 ```objc
 /**
@@ -45,4 +45,3 @@
 //移除请求
 + (void)removeRequestWithParams:(NSDictionary *)paramsDict;
 ````
-- [https 配置和修改]()
