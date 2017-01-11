@@ -1,5 +1,5 @@
 # AFN 封装
-- [https 配置和修改](https://raw.githubusercontent.com/srxboys/RXExtenstion/blob/master/srxboys/https/iOS%20%20https证书到AFN3.x配置再到成功访问%202016-12-19.pdf)
+- [https 配置和修改](https://github.com/srxboys/RXExtenstion/blob/master/srxboys/https/iOS%20%20https%E8%AF%81%E4%B9%A6%E5%88%B0AFN3.x%E9%85%8D%E7%BD%AE%E5%86%8D%E5%88%B0%E6%88%90%E5%8A%9F%E8%AE%BF%E9%97%AE%202016-12-19.pdf)
 - post请求
 ```objc
 /**
